@@ -1,0 +1,129 @@
+/* ----- Body ----- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f8f8f8;  /* off-white */
+  color: #333;
+  padding: 20px;
+}
+
+/* ----- Container ----- */
+.container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ----- Headings ----- */
+h1 {
+  text-align: center;
+  color: #4a90e2;  /* sky blue */
+  margin-bottom: 20px;
+}
+
+h2, h3 {
+  color: #3e6651;  /* sage green */
+  margin-bottom: 10px;
+}
+
+/* ----- Form Inputs ----- */
+input[type="text"], input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+  color: #333;
+  font-size: 15px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: #4a90e2; /* sky blue focus */
+  outline: none;
+}
+
+/* ----- Buttons ----- */
+button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: bold;
+}
+
+/* Add Movie Button */
+form button {
+  width: 100%;
+  background-color: #a8d5ba; /* sage green */
+  color: #fff;
+  margin-top: 6px;
+}
+
+form button:hover {
+  background-color: #7ebf96; /* darker sage green */
+}
+
+/* ----- Movie List ----- */
+.movie-item {
+  padding: 8px;
+  margin: 6px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Buttons inside movie items */
+.btns button {
+  margin-left: 6px;
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+/* Edit Button - Sky Blue */
+.edit-btn {
+  background-color: #4a90e2;
+  color: #fff;
+}
+
+.edit-btn:hover {
+  background-color: #357ab8;
+}
+
+/* Delete Button - Soft Red */
+.delete-btn {
+  background-color: #f28b82;  /* soft red */
+  color: #fff;
+}
+
+.delete-btn:hover {
+  background-color: #e06666;
+}
+
+/* ----- Search Input ----- */
+#search-input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0 15px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+  color: #333;
+}
+
+#search-input:focus {
+  border-color: #4a90e2; /* sky blue */
+  outline: none;
+}
+
+/* ----- Error Messages ----- */
+.error {
+  color: #f28b82; /* soft red */
+  font-weight: bold;
+  margin: 10px 0;
+}
